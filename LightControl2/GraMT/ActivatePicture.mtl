@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<HMIMTConfig>
+  <Information Company="SIEMENS AG" Creator="SIEMENS AG" Version="7.5"></Information>
+  <MainMenu Enabled="-1" MaskColor="12632256" PasswordLevel="0" Visible="-1">
+    <MenuItems>
+      <MenuItem Accelerator="0" Enabled="-1" ID="1" Name="Picture Change" PasswordLevel="0" Separator="0" Visible="-1">
+        <LDTexts>
+          <LDText LCID="2052" Text="Picture Change"></LDText>
+        </LDTexts>
+        <MenuItems>
+          <MenuItem Accelerator="0" Enabled="-1" ID="2" Key="ActivatePicture" Name="Start" PasswordLevel="0" Separator="0" UserData="Floor1" Visible="-1">
+            <LDTexts>
+              <LDText LCID="2052" Text="Start"></LDText>
+            </LDTexts>
+          </MenuItem>
+          <MenuItem Accelerator="0" Enabled="-1" ID="3" Key="ActivatePicture" Name="Sample" PasswordLevel="0" Separator="0" UserData="Floor2" Visible="-1">
+            <LDTexts>
+              <LDText LCID="2052" Text="Sample"></LDText>
+            </LDTexts>
+          </MenuItem>
+        </MenuItems>
+      </MenuItem>
+    </MenuItems>
+  </MainMenu>
+  <Toolbars>
+    <Toolbar Alignment="2" Dockable="0" Enabled="-1" ID="4" ImageSize="16" MaskColor="12632256" Name="WinCC Runtime" PasswordLevel="0" ToolBarStyle="1" Visible="-1">
+      <LDTexts>
+        <LDText LCID="2052" Text="工具栏"></LDText>
+      </LDTexts>
+      <ToolbarItems>
+        <ToolbarItem Enabled="-1" ID="5" Image="stoprt.png" Key="StopRuntime" Name="Stop Runtime" PasswordLevel="0" Separator="0" Visible="-1">
+          <LDTexts>
+            <LDText LCID="2052" Text="Stop Runtime"></LDText>
+          </LDTexts>
+          <LDTooltipTexts>
+            <LDText LCID="2052" Text="Stop Runtime"></LDText>
+          </LDTooltipTexts>
+        </ToolbarItem>
+      </ToolbarItems>
+    </Toolbar>
+  </Toolbars>
+  <Scripts>
+    <Script Src="scriptlib\MenuToolbars_Commands.bmo"></Script>
+  </Scripts>
+</HMIMTConfig>

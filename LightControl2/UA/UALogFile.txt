@@ -1,0 +1,120 @@
+2026-06-18 09:59:52.281 [p=9024, t=0x4bc8] Sync: No redundant partner configured
+2026-06-18 09:59:52.282 [p=9024, t=0x4bc8] Sync: Loading redundancy configuration
+2026-06-18 09:59:52.307 [p=9024, t=0x4bc8] Sync: Redundancy is not activated
+2026-06-18 09:59:52.310 [p=9024, t=0x4bc8] General: Disconnecting configuration.
+2026-06-18 09:59:52.311 [p=9024, t=0x4bc8] General: Connecting configuration.
+2026-06-18 09:59:52.373 [p=9024, t=0x4bc8] General: Connecting to runtime database "CC_LightCon_26_06_18_08_58_21R" on instance "DESKTOP-24H82BI\WINCC"
+2026-06-18 09:59:52.422 [p=9024, t=0x4bc8] General: Checking and upgrading archive table schemas
+2026-06-18 09:59:52.423 [p=9024, t=0x4bc8] General: Archive table schemas are up to date now
+2026-06-18 09:59:52.424 [p=9024, t=0x4bc8] General: Checking and upgrading metadata table schemas
+2026-06-18 09:59:52.426 [p=9024, t=0x4bc8] General: (Re)creating table UA_DirtyRows
+2026-06-18 09:59:52.438 [p=9024, t=0x4bc8] General: Metadata table schemas are up to date now
+2026-06-18 09:59:52.718 [p=9024, t=0x4bc8] CUAServer::ConnectLicenseServices
+2026-06-18 09:59:52.719 [p=9024, t=0x4bc8] CUAServer::DisconnectLicenseServices
+2026-06-18 09:59:52.722 [p=9024, t=0x4bc8] CoCreateInstance of CCLicense.CCLicense.1 succeeded.
+2026-06-18 09:59:52.723 [p=9024, t=0x4bc8] CreateInstance of CLicenseTimerThread succeeded.
+2026-06-18 09:59:57.735 [p=9024, t=0x616c] CUAServer::OnLicenseCheck (first call).
+2026-06-18 10:19:10.361 [p=9024, t=0x1864] General: ProjectEvent: 3
+2026-06-18 10:19:10.363 [p=9024, t=0x1864] General: Project activate
+2026-06-18 10:19:10.364 [p=9024, t=0x1864] General: Start deactivating the project...
+2026-06-18 10:19:10.365 [p=9024, t=0x1864] Sync: Loading redundancy configuration
+2026-06-18 10:19:10.371 [p=9024, t=0x1864] Sync: Redundancy is not activated
+2026-06-18 10:19:35.640 [p=9024, t=0x6124] CUAServer::SendInvalidQCToPartner - On Deactivate send invalid QCs to partner
+2026-06-18 10:19:35.642 [p=9024, t=0x1864] General: ProjectEvent: 4
+2026-06-18 10:19:35.650 [p=9024, t=0x1864] General: Start deactivating the project...
+2026-06-18 10:19:35.663 [p=9024, t=0x1864] General: Project deactivated
+2026-06-18 10:20:14.727 [p=9024, t=0x1864] General: ProjectEvent: 3
+2026-06-18 10:20:14.729 [p=9024, t=0x1864] General: Project activate
+2026-06-18 10:20:14.730 [p=9024, t=0x1864] General: Start deactivating the project...
+2026-06-18 10:20:14.731 [p=9024, t=0x1864] Sync: Loading redundancy configuration
+2026-06-18 10:20:14.737 [p=9024, t=0x1864] Sync: Redundancy is not activated
+2026-06-18 10:56:25.023 [p=9024, t=0x39c0] CUAServer::SendInvalidQCToPartner - On Deactivate send invalid QCs to partner
+2026-06-18 10:56:25.029 [p=9024, t=0x1864] General: ProjectEvent: 4
+2026-06-18 10:56:25.033 [p=9024, t=0x1864] General: Start deactivating the project...
+2026-06-18 10:56:25.059 [p=9024, t=0x1864] General: Project deactivated
+2026-06-18 10:56:34.821 [p=9024, t=0x1864] General: ProjectEvent: 3
+2026-06-18 10:56:34.823 [p=9024, t=0x1864] General: Project activate
+2026-06-18 10:56:34.824 [p=9024, t=0x1864] General: Start deactivating the project...
+2026-06-18 10:56:34.826 [p=9024, t=0x1864] Sync: Loading redundancy configuration
+2026-06-18 10:56:34.832 [p=9024, t=0x1864] Sync: Redundancy is not activated
+2026-06-18 13:08:10.676 [p=9024, t=0x7270] CUAServer::SendInvalidQCToPartner - On Deactivate send invalid QCs to partner
+2026-06-18 13:08:10.694 [p=9024, t=0x1864] General: ProjectEvent: 4
+2026-06-18 13:08:10.699 [p=9024, t=0x1864] General: Start deactivating the project...
+2026-06-18 13:08:10.713 [p=9024, t=0x1864] General: Project deactivated
+2026-06-18 13:20:47.332 [p=9024, t=0x1864] General: ProjectEvent: 3
+2026-06-18 13:20:47.333 [p=9024, t=0x1864] General: Project activate
+2026-06-18 13:20:47.335 [p=9024, t=0x1864] General: Start deactivating the project...
+2026-06-18 13:20:47.336 [p=9024, t=0x1864] Sync: Loading redundancy configuration
+2026-06-18 13:20:47.343 [p=9024, t=0x1864] Sync: Redundancy is not activated
+2026-06-18 13:20:53.244 [p=9024, t=0x5188] CUAServer::SendInvalidQCToPartner - On Deactivate send invalid QCs to partner
+2026-06-18 13:20:53.245 [p=9024, t=0x1864] General: ProjectEvent: 4
+2026-06-18 13:20:53.246 [p=9024, t=0x1864] General: Start deactivating the project...
+2026-06-18 13:20:53.272 [p=9024, t=0x1864] General: Project deactivated
+2026-06-18 13:21:14.336 [p=9024, t=0x1864] General: ProjectEvent: 3
+2026-06-18 13:21:14.338 [p=9024, t=0x1864] General: Project activate
+2026-06-18 13:21:14.340 [p=9024, t=0x1864] General: Start deactivating the project...
+2026-06-18 13:21:14.341 [p=9024, t=0x1864] Sync: Loading redundancy configuration
+2026-06-18 13:21:14.348 [p=9024, t=0x1864] Sync: Redundancy is not activated
+2026-06-18 13:21:23.002 [p=9024, t=0x5188] CUAServer::SendInvalidQCToPartner - On Deactivate send invalid QCs to partner
+2026-06-18 13:21:23.018 [p=9024, t=0x1864] General: ProjectEvent: 4
+2026-06-18 13:21:23.019 [p=9024, t=0x1864] General: Start deactivating the project...
+2026-06-18 13:21:23.032 [p=9024, t=0x1864] General: Project deactivated
+2026-06-18 13:24:12.603 [p=9024, t=0x1864] General: ProjectEvent: 3
+2026-06-18 13:24:12.605 [p=9024, t=0x1864] General: Project activate
+2026-06-18 13:24:12.606 [p=9024, t=0x1864] General: Start deactivating the project...
+2026-06-18 13:24:12.607 [p=9024, t=0x1864] Sync: Loading redundancy configuration
+2026-06-18 13:24:12.614 [p=9024, t=0x1864] Sync: Redundancy is not activated
+2026-06-18 13:24:29.610 [p=9024, t=0x603c] CUAServer::SendInvalidQCToPartner - On Deactivate send invalid QCs to partner
+2026-06-18 13:24:29.626 [p=9024, t=0x1864] General: ProjectEvent: 4
+2026-06-18 13:24:29.627 [p=9024, t=0x1864] General: Start deactivating the project...
+2026-06-18 13:24:29.640 [p=9024, t=0x1864] General: Project deactivated
+2026-06-18 13:27:31.206 [p=9024, t=0x1864] General: ProjectEvent: 3
+2026-06-18 13:27:31.208 [p=9024, t=0x1864] General: Project activate
+2026-06-18 13:27:31.209 [p=9024, t=0x1864] General: Start deactivating the project...
+2026-06-18 13:27:31.210 [p=9024, t=0x1864] Sync: Loading redundancy configuration
+2026-06-18 13:27:31.216 [p=9024, t=0x1864] Sync: Redundancy is not activated
+2026-06-18 13:29:51.771 [p=9024, t=0x66bc] CUAServer::SendInvalidQCToPartner - On Deactivate send invalid QCs to partner
+2026-06-18 13:29:51.772 [p=9024, t=0x1864] General: ProjectEvent: 4
+2026-06-18 13:29:51.773 [p=9024, t=0x1864] General: Start deactivating the project...
+2026-06-18 13:29:51.797 [p=9024, t=0x1864] General: Project deactivated
+2026-06-18 15:12:53.754 [p=9024, t=0x1864] General: ProjectEvent: 3
+2026-06-18 15:12:53.755 [p=9024, t=0x1864] General: Project activate
+2026-06-18 15:12:53.756 [p=9024, t=0x1864] General: Start deactivating the project...
+2026-06-18 15:12:53.757 [p=9024, t=0x1864] Sync: Loading redundancy configuration
+2026-06-18 15:12:53.764 [p=9024, t=0x1864] Sync: Redundancy is not activated
+2026-06-18 15:15:56.818 [p=9024, t=0x7a9c] CUAServer::SendInvalidQCToPartner - On Deactivate send invalid QCs to partner
+2026-06-18 15:15:56.821 [p=9024, t=0x1864] General: ProjectEvent: 4
+2026-06-18 15:15:56.841 [p=9024, t=0x1864] General: Start deactivating the project...
+2026-06-18 15:15:56.860 [p=9024, t=0x1864] General: Project deactivated
+2026-06-18 15:16:05.722 [p=9024, t=0x1864] General: ProjectEvent: 3
+2026-06-18 15:16:05.723 [p=9024, t=0x1864] General: Project activate
+2026-06-18 15:16:05.725 [p=9024, t=0x1864] General: Start deactivating the project...
+2026-06-18 15:16:05.726 [p=9024, t=0x1864] Sync: Loading redundancy configuration
+2026-06-18 15:16:05.735 [p=9024, t=0x1864] Sync: Redundancy is not activated
+2026-06-18 15:16:08.020 [p=9024, t=0x7a9c] CUAServer::SendInvalidQCToPartner - On Deactivate send invalid QCs to partner
+2026-06-18 15:16:08.021 [p=9024, t=0x1864] General: ProjectEvent: 4
+2026-06-18 15:16:08.022 [p=9024, t=0x1864] General: Start deactivating the project...
+2026-06-18 15:16:08.048 [p=9024, t=0x1864] General: Project deactivated
+2026-06-18 16:21:12.553 [p=9024, t=0x1864] General: ProjectEvent: 3
+2026-06-18 16:21:12.555 [p=9024, t=0x1864] General: Project activate
+2026-06-18 16:21:12.556 [p=9024, t=0x1864] General: Start deactivating the project...
+2026-06-18 16:21:12.558 [p=9024, t=0x1864] Sync: Loading redundancy configuration
+2026-06-18 16:21:12.565 [p=9024, t=0x1864] Sync: Redundancy is not activated
+2026-06-18 16:51:57.500 [p=9024, t=0x17c0] CUAServer::SendInvalidQCToPartner - On Deactivate send invalid QCs to partner
+2026-06-18 16:51:57.504 [p=9024, t=0x1864] General: ProjectEvent: 4
+2026-06-18 16:51:57.506 [p=9024, t=0x1864] General: Start deactivating the project...
+2026-06-18 16:51:57.523 [p=9024, t=0x1864] General: Project deactivated
+2026-06-18 16:52:14.230 [p=9024, t=0x1864] General: ProjectEvent: 3
+2026-06-18 16:52:14.232 [p=9024, t=0x1864] General: Project activate
+2026-06-18 16:52:14.233 [p=9024, t=0x1864] General: Start deactivating the project...
+2026-06-18 16:52:14.234 [p=9024, t=0x1864] Sync: Loading redundancy configuration
+2026-06-18 16:52:14.244 [p=9024, t=0x1864] Sync: Redundancy is not activated
+2026-06-18 17:34:31.957 [p=9024, t=0x795c] CUAServer::SendInvalidQCToPartner - On Deactivate send invalid QCs to partner
+2026-06-18 17:34:31.959 [p=9024, t=0x1864] General: ProjectEvent: 4
+2026-06-18 17:34:31.959 [p=9024, t=0x1864] General: Start deactivating the project...
+2026-06-18 17:34:31.985 [p=9024, t=0x1864] General: Project deactivated
+2026-06-18 17:34:38.557 [p=9024, t=0x1864] General: ProjectEvent: 2
+2026-06-18 17:34:38.558 [p=9024, t=0x1864] General: Start closing the project...
+2026-06-18 17:34:38.559 [p=9024, t=0x1864] General: Start deactivating the project...
+2026-06-18 17:34:38.560 [p=9024, t=0x1864] CUAServer::DisconnectLicenseServices
+2026-06-18 17:34:38.819 [p=9024, t=0x1864] General: Disconnecting configuration.

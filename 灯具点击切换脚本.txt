@@ -1,0 +1,18 @@
+#include "apdefap.h"
+void Click(char* lpszPictureName, char* lpszObjectName )
+{
+    // 灯具控制变量：0=感应, 1=关, 3=开
+
+    // 状态切换逻辑：
+    // 0(感应) -> 1(关) -> 3(开) -> 0(感应) 循环切换
+
+    int currentState = GetTagWord("GW01_Lamp001_Switch");
+
+    if (currentState == 0) {
+        SetTagWord("GW01_Lamp001_Switch", 1); // 感应 → 关
+    } else if (currentState == 1) {
+        SetTagWord("GW01_Lamp001_Switch", 3); // 关 → 开
+    } else if (currentState == 3) {
+        SetTagWord("GW01_Lamp001_Switch", 0); // 开 → 感应
+    }
+}
